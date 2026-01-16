@@ -1,0 +1,8 @@
+[	
+	{
+		"name":"test spell",
+		"price": 100,
+		"visible": true,
+		"requirements":[]
+	}
+]

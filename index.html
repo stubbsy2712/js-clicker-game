@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" href="style.css">
+	</head>
+</head>
+<body>
+	<h1>Adventure clicker (if the name's not already taken)</h1>
+	
+	<div id="scenarioInfo">
+		<p><span id="scenarioName">scenario name</span>: <span id="enemiesInScenarioDefeated">enemies in scenario defeated</span>/<span id="enemiesInScenarioTotal">enemies in scenario total</span></p>
+	</div>
+
+	<div id="enemyInfo">
+			<p><span id="enemyName">enemy name: </span></p>
+				<div class="health-bar">
+					<div class="health-bar-fill" id="enemy-health">
+						<span id="enemyHealth">enemy health</span>
+					</div>
+				</div>
+		<img id="enemyPic" width="32" height="32">
+	</div>
+
+	<div id="goldCount">
+		<p>gold: <span id="gold">gold count</span></p>
+	</div>
+
+	<div id="levelInfo">
+		<p>level: <span id="level">level</span></p>
+		<p>xp: <span id="currentXp">xp</span> / <span id="xpRequired">xp required</span></p>
+	</div>
+
+	<div id="attackSection">
+		<button id="attackButton">Attack!</button>
+		<p>Attack damage: <span id="attackDamage"></span> </p>
+		<p>Damage per second: <span id="damagePerSecond"></span></p>
+	</div>
+
+	<h2>Owned Upgrades</h2>
+	<div id="ownedUpgrades"></div>
+
+	<h2>Upgrades Shop</h2>
+	<div id="upgrades"></div>
+
+	<div id="savingSettings">
+		<button id="exportSaveButton">export save</button>
+		<form class="form" id="importSaveForm">
+			<input id="importSaveInput" type="file">select save</input>
+			<button id="importSaveButton" type="file">load</button>
+		</class>
+	</div>
+
+	<script type="module" src="runGame.js"></script>
+</body>
+</html>

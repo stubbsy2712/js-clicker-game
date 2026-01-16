@@ -1,0 +1,82 @@
+[
+	{
+		"name":"Small Rat",
+		"healthPerLevel":10,
+		"healthRange":10,
+		"minLevel":1,
+		"maxLevel":2,
+		"levelRange":1,
+		"goldPerLevel": 2,
+		"goldPerLevelRange": 0.1
+	},
+	{
+		"name": "Medium Rat",
+		"healthPerLevel": 10,
+		"healthRange": 10,
+		"minLevel": 1,
+		"maxLevel": 2,
+		"levelRange": 1,
+		"goldPerLevel": 2,
+		"goldPerLevelRange": 0.1
+	},
+	{
+		"name":"Big Rat",
+		"healthPerLevel":10,
+		"healthRange":10,
+		"minLevel":1,
+		"maxLevel":2,
+		"levelRange":1,
+		"goldPerLevel": 2,
+		"goldPerLevelRange": 0.1
+	},
+	{
+		"name": "Alligator",
+		"healthPerLevel": 10,
+		"healthRange": 10,
+		"minLevel": 1,
+		"maxLevel": 2,
+		"levelRange": 1,
+		"goldPerLevel": 2,
+		"goldPerLevelRange": 0.1
+	},
+	{
+		"name":"Sentient Turd",
+		"healthPerLevel":10,
+		"healthRange":10,
+		"minLevel":1,
+		"maxLevel":2,
+		"levelRange":1,
+		"goldPerLevel": 2,
+		"goldPerLevelRange": 0.1
+	},
+	{
+		"name":"Glob",
+		"healthPerLevel":50,
+		"healthRange":20,
+		"minLevel":1,
+		"maxLevel":2,
+		"levelRange":1,
+		"goldPerLevel": 2,
+		"goldPerLevelRange": 0.1
+	},
+	{
+		"name":"The Trash Man",
+		"healthPerLevel":50,
+		"healthRange":20,
+		"minLevel":1,
+		"maxLevel":2,
+		"levelRange":1,
+		"goldPerLevel": 2,
+		"goldPerLevelRange": 0.1
+	},
+	{
+		"name": "The Rat King",
+		"healthPerLevel": 50,
+		"healthRange": 20,
+		"minLevel": 11,
+		"maxLevel": 21,
+		"levelRange": 2,
+		"goldPerLevel": 5,
+		"goldPerLevelRange": 1
+	}
+]

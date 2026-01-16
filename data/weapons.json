@@ -1,0 +1,97 @@
+[
+	{
+		"name":"Sword Hand",
+		"damage":0,
+		"price":0,
+		"slot": "sword",
+		"level":1,
+		"tier":0,
+		"requirements": [],
+		"visible":true
+	},
+	{
+		"name":"Iron Sword",
+		"damage":1,
+		"price":0,
+		"slot":"sword",
+		"level":1,
+		"tier":1,
+		"requirements": [
+			"Sword Hand"
+		],
+		"visible": true
+	},
+	{
+		"name":"Steel Sword",
+		"damage":2,
+		"price":10,
+		"tier":2,
+		"requirements":[
+			"Iron Sword"
+		],
+		"slot":"sword",
+		"material":"iron",
+		"level": 1,
+		"visible": true
+	},
+
+	{
+		"name":"Axe Hand",
+		"damage":1,
+		"price":1,
+		"tier":0,
+		"requirements":[
+			"Steel Sword"
+		],
+		"slot":"axe",
+		"material":"iron",
+		"level": 1,
+		"visible": true
+	},
+	{
+		"name":"Iron Axe",
+		"damage":1,
+		"price":3,
+		"tier":1,
+		"requirements":[
+			"Axe Hand"
+		],
+		"slot":"axe",
+		"level": 1,
+		"visible": true
+	},
+
+	{
+		"name":"Spear Hand",
+		"damage":0,
+		"price":200,
+		"tier":0,
+		"requirements":[
+			"Iron Axe"
+		],
+		"slot":"spear",
+		"level": 1,
+		"visible": true
+	},
+
+	{
+		"name":"Halberd Hand",
+		"damage": 100,
+		"level": 1,
+		"price": 1,
+		"slot": "halberd",
+		"tier":0,
+		"visible": true,
+		"requirements": []
+	},
+	{
+		"name":"Katana Hand",
+		"damage": 0,
+		"level": 1,
+		"price": 10,
+		"slot": "katana",
+		"tier":0,
+		"visible": true,
+		"requirements": []
+	}
+]

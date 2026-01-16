@@ -1,0 +1,18 @@
+[
+	{
+		"level":0,
+		"xpPerLevel":100
+	},
+	{
+		"level":1,
+		"xpPerLevel": 10
+	},
+	{
+		"level": 11,
+		"xpPerLevel": 20
+	},
+	{
+		"level": 21,
+		"xpPerLevel": 30
+	}
+]

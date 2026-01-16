@@ -1,0 +1,56 @@
+[
+	{
+		"name":"Sewer",
+		"minimumLevel":1,
+		"maximumLevel":15,
+		"enemies":[
+			"Small Rat",
+			"Medium Rat",
+			"Sentient Turd"
+		],
+		"bosses":[
+			"The Trash Man",
+			"Medium Rat",
+			"Glob"
+		],
+		"enemyCount":5,
+		"enemyRange":2,
+		"bossCount":1,
+		"bossRange":1
+	},
+	{
+		"name":"Nest of the Rat King",
+		"minimumLevel": 10,
+		"maximumLevel": 20,
+		"enemies": [
+			"Small Rat",
+			"Medium Rat",
+			"Big Rat"
+		],
+		"bosses": [
+			"The Rat King"
+		],
+		"enemyCount": 5,
+		"enemyRange": 2,
+		"bossCount": 1,
+		"bossRange": 1
+	},
+	{
+		"name":"Valhala",
+		"minimumLevel":400,
+		"maximumLevel":500,
+		"enemies":[
+			"Glob",
+			"Alligator"
+		],
+		"bosses":[
+			"Odin",
+			"Fenrir",
+			"Loki"
+		],
+		"enemyCount":5,
+		"enemyRange":2,
+		"bossCount":1,
+		"bossRange":1
+	}
+]

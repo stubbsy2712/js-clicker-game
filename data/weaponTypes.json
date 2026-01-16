@@ -1,0 +1,26 @@
+[
+	{
+		"name":"sword",
+		"baseAttackTime":1
+	},
+	{
+		"name":"axe",
+		"baseAttackTime":4
+	},
+	{
+		"name":"warhammer",
+		"baseAttackTime":8
+	},
+	{
+		"name": "halberd",
+		"baseAttackTime": 10
+	},
+	{
+		"name": "spear",
+		"baseAttackTime": 10
+	},
+	{
+		"name": "katana",
+		"baseAttackTime": 1
+	}
+]

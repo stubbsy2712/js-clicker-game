@@ -1,0 +1,52 @@
+body {
+	text-align: center;
+	font-family: Arial, sans-serif;
+}
+#points {
+	font-size: 36px;
+	margin-bottom: 20px;
+}
+button {
+	font-size: 24px;
+	padding: 10px 20px;
+	cursor: pointer;
+}
+#upgrades {
+	margin-top: 30px;
+}
+.upgrade {
+	margin: 5px;
+	padding: 5px;
+	border: 1px solid #ccc;
+	cursor: pointer;
+}
+
+.health-bar {
+  width: 200px;
+  height: 24px;
+  background-color: #1b126b;
+  border: 1px solid #000;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+  font-family: sans-serif;
+  margin: 0 auto;
+}
+
+.health-bar-fill {
+  height: 100%;
+  background-color: red;
+  width: 100%;
+  position: relative;
+  transition: width 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+.health-bar-fill span {
+  z-index: 1;
+  pointer-events: none;
+}

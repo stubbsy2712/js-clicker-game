@@ -1,0 +1,9 @@
+[
+	{
+		"name":"basic rune",
+		"portion":0.2,
+		"price": 20,
+		"visible": true,
+		"requirements": []
+	}
+]
